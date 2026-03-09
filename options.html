@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chrome Tab Manager - 设置</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Chrome Tab Manager 设置</h1>
+    
+    <div class="section">
+      <h2>双击关闭功能</h2>
+      <div class="setting-item">
+        <label class="switch">
+          <input type="checkbox" id="doubleClickEnabled">
+          <span class="slider"></span>
+        </label>
+        <label for="doubleClickEnabled" class="setting-label">启用双击页面边缘关闭标签页</label>
+      </div>
+      <p class="description">在页面左侧或右侧边缘双击可快速关闭当前标签页</p>
+    </div>
+
+    <div class="section">
+      <h2>激活区域宽度</h2>
+      <div class="setting-item">
+        <label for="zoneWidth" class="setting-label">边缘区域宽度：<span id="zoneWidthValue">100</span> 像素</label>
+        <input type="range" id="zoneWidth" min="50" max="300" value="100" step="10">
+      </div>
+      <p class="description">设置页面左右两侧可触发双击关闭的区域宽度（50-300像素）</p>
+    </div>
+
+    <div class="section">
+      <button id="saveButton" class="save-button">保存设置</button>
+      <span id="saveStatus" class="save-status"></span>
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

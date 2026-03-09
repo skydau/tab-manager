@@ -1,0 +1,32 @@
+# Node modules
+node_modules/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Test coverage
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Build artifacts (keep release folder for distribution)
+# release/
+
+# Kiro internal files (optional - you may want to keep specs)
+# .kiro/
+
+# Summary and verification files (generated during development)
+TASK_12_COMPLETION_SUMMARY.md
+VERIFICATION_REPORT.md
+deploy-fix.sh

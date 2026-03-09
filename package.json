@@ -1,0 +1,21 @@
+{
+  "name": "chrome-tab-manager",
+  "version": "1.0.0",
+  "description": "Chrome标签管理器扩展",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/**/*.test.js",
+    "test:unit": "node --test tests/*.test.js",
+    "test:property": "node --test tests/property/*.test.js"
+  },
+  "devDependencies": {
+    "fast-check": "^4.5.3",
+    "jsdom": "^28.1.0"
+  },
+  "keywords": [
+    "chrome-extension",
+    "tab-manager"
+  ],
+  "author": "",
+  "license": "MIT"
+}
